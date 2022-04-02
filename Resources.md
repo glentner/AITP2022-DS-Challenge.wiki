@@ -55,7 +55,13 @@ GB) and will not be sufficient for this competition. Your _scratch_ directory is
 different file system but available in the same way (e.g., `/scratch/halstead/t/trainXX/`).
 There is a per user 100 TB (1M file) quota, so plenty of space.
 
-_Until tomorrow_ ...
+Your first order of business should be to clone the fork you made of this repository
+there and then copy over the dataset from this public space.
+
+```
+trainXX@halstead-a123:~ $ mkdir $CLUSTER_SCRATCH/data
+trainXX@halstead-a123:~ $ rsync -avhP ~glentner/public/datasets/noaa/gsod/archive/ $CLUSTER_SCRATCH/data/
+```
 
 <br>
 
